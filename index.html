@@ -4,26 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Photo Vault Offline: a private photo and video vault for Android</title>
-<meta name="description" content="Photo Vault Offline keeps your photos and videos encrypted on your phone. No internet, no accounts, no cloud.">
+<meta name="description" content="Photo Vault Offline keeps your photos and videos encrypted on your phone. No internet, no accounts, no cloud, no ads.">
+<meta property="og:title" content="Photo Vault Offline">
+<meta property="og:description" content="Your private photos stay on your phone. Encrypted, fully offline, no accounts.">
+<meta property="og:image" content="https://pvo.jasonworldoftech.com/img/icon.png">
+<link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header><a href="./">Photo Vault Offline</a><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
-<main>
+<body class="home">
+<header><a class="brand" href="./"><img src="img/icon.png" alt="" width="28" height="28">Photo Vault Offline</a><nav><a href="#features">Features</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></nav></header>
+
 <section class="hero">
-<h1>Your private photos stay on your phone.</h1>
-<p>Photo Vault Offline encrypts your photos and videos and keeps them only inside the app. It has no internet access at all, so nothing is uploaded, tracked or shared.</p>
-<a class="button" href="https://play.google.com/store/apps/details?id=com.jasonworldoftech.pvo">Get it on Google Play</a>
+  <div class="hero-text">
+    <p class="eyebrow">For Android · One-time purchase</p>
+    <h1>Your private photos<br>stay on your phone.</h1>
+    <p class="lead">Photo Vault Offline encrypts your photos and videos and keeps them only inside the app. It has no internet access at all, so nothing is ever uploaded, tracked or shared.</p>
+    <div class="cta">
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.jasonworldoftech.pvo">Get it on Google Play</a>
+      <span class="note">No subscription · No ads · No account</span>
+    </div>
+  </div>
+  <div class="hero-phones">
+    <img class="phone back" src="img/screen-offline.webp" alt="Welcome screen: No internet. No accounts. No cloud." width="270" height="540">
+    <img class="phone front" src="img/screen-pin.webp" alt="Lock screen with PIN pad and fingerprint button" width="270" height="540">
+  </div>
 </section>
-<ul class="facts">
-<li><strong>Fully offline</strong>The app has no internet permission. It works in airplane mode.</li>
-<li><strong>Encrypted</strong>AES-256 encryption, with keys protected by your phone's security hardware.</li>
-<li><strong>No accounts</strong>No sign-up, no email, no analytics, no ads.</li>
-<li><strong>Your originals are safe</strong>Importing never deletes the photos in your gallery.</li>
-</ul>
-<h2>Important</h2>
-<p>There is no cloud backup and no password recovery. If you forget your PIN, uninstall the app, or reset or lose your phone, the vault cannot be recovered. Export anything you want to keep.</p>
+
+<section class="badges" aria-label="Highlights">
+  <span>No internet permission</span><span>AES-256 encryption</span><span>Works in airplane mode</span><span>12 languages</span>
+</section>
+
+<main>
+<section id="features">
+  <h2 class="section-title">Built to keep things private</h2>
+  <ul class="features">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3l19 19M8.5 8.6A5 5 0 0 0 7 12H5a4 4 0 0 0 0 8h12m3.5-1.5A4 4 0 0 0 19 12h-.5A6.5 6.5 0 0 0 10.7 6"/></svg><strong>Truly offline</strong>The app does not ask for internet access. It cannot upload anything, even if it wanted to.</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><strong>Encrypted on your phone</strong>Every photo, video and thumbnail is encrypted with AES-256. Keys are protected by your phone's security hardware.</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11c0 3-1 6-3 8M8 6a6 6 0 0 1 10 4c0 2 0 4-1 6M5 9a8 8 0 0 1 1-2m-1 6c0 2-.5 3-1 4m11-6c0 3-1 6-2 8"/></svg><strong>PIN, password or fingerprint</strong>Unlock with a PIN or password, or with a strong fingerprint where your phone supports it.</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M4 7l3 3M20 7l-3 3"/></svg><strong>Flip to lock</strong>Turn the phone face down and the vault locks instantly. Auto-lock does it for you when you leave.</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><strong>Choose your icon</strong>Pick a different launcher icon and name, like Gallery, Files, Notes or Calculator.</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16l4-4 4 4 3-3 5 5M4 4h16v16H4z"/></svg><strong>Feels like a real gallery</strong>Albums, select-all, pinch to resize the grid, swipe to close, smooth video with gesture controls.</li>
+  </ul>
+</section>
+
+<section class="screens" aria-label="Screenshots">
+  <h2 class="section-title">A closer look</h2>
+  <div class="strip">
+    <figure><img src="img/screen-home.webp" alt="Welcome screen: your photos stay on this phone" width="216" height="432" loading="lazy"><figcaption>Private by design</figcaption></figure>
+    <figure><img src="img/screen-icons.webp" alt="App icon picker with six icons" width="216" height="432" loading="lazy"><figcaption>Six app icons</figcaption></figure>
+    <figure><img src="img/screen-languages.webp" alt="Language picker with twelve languages" width="216" height="432" loading="lazy"><figcaption>12 languages</figcaption></figure>
+    <figure><img src="img/screen-pin.webp" alt="PIN lock screen" width="216" height="432" loading="lazy"><figcaption>Quick, safe unlock</figcaption></figure>
+  </div>
+</section>
+
+<section class="honest">
+  <h2 class="section-title">Honest about the limits</h2>
+  <p>There is <strong>no cloud backup and no password recovery</strong>. That is what keeps your photos private, and it means nobody, including us, can get them back. If you forget your PIN, uninstall the app, or reset or lose your phone, the vault is gone. Export anything you want to keep.</p>
+  <p>Importing never deletes the originals in your gallery. A different app icon makes PVO less obvious, but it does not hide the app.</p>
+</section>
+
+<section id="faq">
+  <h2 class="section-title">Questions</h2>
+  <details><summary>Can you see my photos?</summary><p>No. The app has no internet permission and we run no servers. Your photos never leave your phone.</p></details>
+  <details><summary>What happens if I forget my PIN?</summary><p>The vault cannot be opened. There is no reset and no back door, by design. Keep your own copies of anything important.</p></details>
+  <details><summary>Does it delete photos from my gallery?</summary><p>No. PVO encrypts a copy. You decide whether to delete the original yourself.</p></details>
+  <details><summary>Does it work without internet?</summary><p>Yes, always. It works in airplane mode, because it never uses the internet.</p></details>
+  <details><summary>Why no face unlock on my phone?</summary><p>PVO only accepts biometrics that Android rates as strong. Most face unlock on Android uses the normal front camera and is rated weak, so it is not offered.</p></details>
+  <details><summary>Is it a subscription?</summary><p>No. You pay once on Google Play and it is yours. No ads, no in-app purchases.</p></details>
+</section>
 </main>
-<footer>© 2026 Jason World of Tech · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="mailto:support@jasonworldoftech.com">Contact</a></footer>
+
+<footer>© 2026 Jason World of Tech · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="mailto:support@jasonworldoftech.com">support@jasonworldoftech.com</a></footer>
 </body>
 </html>
